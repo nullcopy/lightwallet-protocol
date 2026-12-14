@@ -16,8 +16,9 @@ enum PoolType {
     ORCHARD = 3;
     IRONWOOD = 4;
     // Selects `CompactTx.pqVin` and `CompactTx.pqVout` only.
-    // If `LightdInfo.pqCompactSupport` is false, `GetBlockRange` and `GetMempoolTx`
-    // MUST return `UNIMPLEMENTED`. Clients MUST check `pqCompactSupport`.
+    // If a `GetBlockRange` or `GetMempoolTx` request includes `PQ_TRANSPARENT`
+    // and `LightdInfo.pqCompactSupport` is false, the server MUST return
+    // `UNIMPLEMENTED`. Clients MUST check `pqCompactSupport`.
     PQ_TRANSPARENT = 5;
 }
 

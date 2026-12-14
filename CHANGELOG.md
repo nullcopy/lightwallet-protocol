@@ -7,8 +7,9 @@ and this library adheres to Rust's notion of
 
 ## [Unreleased]
 
-The PQ transaction layout (PQ input and output lists in the v7 transparent
-bundle) remains a draft pending the ZIP 248 owners.
+The draft [ZIP 248](https://zips.z.cash/zip-0248) specifies the PQ input and
+output lists in the v7 transparent bundle and the shared outpoint numbering
+for legacy and PQ outputs.
 
 ### Added
 - `compact_formats.CompactPqTxOut`, which represents an output of the
